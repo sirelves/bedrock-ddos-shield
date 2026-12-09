@@ -128,7 +128,7 @@
 <circle cx="764.2" cy="262.4" r="3" fill="#8250df"/>
 <circle cx="782.1" cy="262.4" r="3" fill="#8250df"/>
 <circle cx="800.0" cy="262.4" r="3" fill="#8250df"/>
-<polyline points="280.8,286.0 298.7,278.1 316.6,278.1 334.5,278.1 352.4,278.1 370.3,278.1 388.2,278.1 406.1,278.1 424.0,278.1 441.9,278.1 459.8,278.1 477.7,270.3 495.6,270.3 513.5,270.3 531.4,270.3 549.3,270.3 567.2,270.3 585.1,270.3 603.0,270.3 621.0,270.3 638.9,270.3 656.8,270.3 674.7,270.3 692.6,270.3 710.5,270.3 728.4,270.3 746.3,270.3 764.2,270.3 782.1,270.3 800.0,270.3" fill="none" stroke="#bf8700" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="280.8,286.0 298.7,278.1 316.6,278.1 334.5,278.1 352.4,278.1 370.3,278.1 388.2,278.1 406.1,278.1 424.0,278.1 441.9,278.1 459.8,278.1 477.7,270.3 495.6,270.3 513.5,270.3 531.4,270.3 549.3,270.3 567.2,270.3 585.1,270.3 603.0,270.3 621.0,270.3 638.9,270.3 656.8,270.3 674.7,270.3 692.6,270.3 710.5,270.3 728.4,270.3 746.3,270.3 764.2,270.3 782.1,270.3 800.0,262.4" fill="none" stroke="#bf8700" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="280.8" cy="286.0" r="3" fill="#bf8700"/>
 <circle cx="298.7" cy="278.1" r="3" fill="#bf8700"/>
 <circle cx="316.6" cy="278.1" r="3" fill="#bf8700"/>
@@ -158,7 +158,7 @@
 <circle cx="746.3" cy="270.3" r="3" fill="#bf8700"/>
 <circle cx="764.2" cy="270.3" r="3" fill="#bf8700"/>
 <circle cx="782.1" cy="270.3" r="3" fill="#bf8700"/>
-<circle cx="800.0" cy="270.3" r="3" fill="#bf8700"/>
+<circle cx="800.0" cy="262.4" r="3" fill="#bf8700"/>
 <rect x="48.0" y="322.0" width="11" height="11" rx="3" fill="#0969da"/>
 <text x="65.0" y="332.0" font-size="12" fill="#57606a">clones/dia <tspan font-weight="700" fill="#0969da">11</tspan></text>
 <rect x="236.0" y="322.0" width="11" height="11" rx="3" fill="#1a7f37"/>
@@ -166,6 +166,6 @@
 <rect x="424.0" y="322.0" width="11" height="11" rx="3" fill="#8250df"/>
 <text x="441.0" y="332.0" font-size="12" fill="#57606a">downloads <tspan font-weight="700" fill="#8250df">3</tspan></text>
 <rect x="612.0" y="322.0" width="11" height="11" rx="3" fill="#bf8700"/>
-<text x="629.0" y="332.0" font-size="12" fill="#57606a">stars <tspan font-weight="700" fill="#bf8700">2</tspan></text>
+<text x="629.0" y="332.0" font-size="12" fill="#57606a">stars <tspan font-weight="700" fill="#bf8700">3</tspan></text>
 <text x="48" y="348" font-size="10" fill="#afb8c1">sem telemetria — métricas públicas do GitHub, atualizadas diariamente</text>
 </svg>
